@@ -81,24 +81,12 @@
       letter-spacing: -4px;
       margin-bottom: 32px;
     }
-    .hero-h1 .l2 {
-      /* Outlined word. The stroke was 22% white with no fill, which all but
-         disappeared on a phone, so it now carries a brighter stroke plus a
-         faint fill to hold the letterforms together at small sizes. */
-      -webkit-text-stroke: 1.6px rgba(255,255,255,0.58);
-      color: rgba(255,255,255,0.08);
-      display: block;
-    }
-    @media (max-width: 700px) {
-      /* A hairline stroke thins out as the type scales down, so phones get a
-         heavier, brighter outline. */
-      .hero-h1 .l2 {
-        -webkit-text-stroke-width: 2px;
-        -webkit-text-stroke-color: rgba(255,255,255,0.72);
-        color: rgba(255,255,255,0.12);
-      }
-    }
-    .hero-h1 .l3 { color: var(--gold); display: block; }
+    /* GOALIES carries the gold, not ARE BUILT. The outlined treatment was
+       dropped: hollow letters over the fence in the hero photo let the image
+       read straight through the word, which is what made it illegible on a
+       phone. Gold on the niche word is also the point of the page. */
+    .hero-h1 .l2 { color: var(--gold); display: block; }
+    .hero-h1 .l3 { color: #fff; display: block; }
     .hero-sub {
       font-size: 16px;
       color: var(--white-60);

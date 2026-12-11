@@ -21,7 +21,21 @@ This table is the source of truth. It supersedes any older pricing found in the 
 | **Lab Membership** | $249/mo | 1 coached session/week | Month-to-month. Cancel anytime. **Includes unlimited uncoached open ice + the full Mental Edge program.** |
 | **Lab Membership Plus** | $499/mo | 2 coached sessions/week | Month-to-month. Cancel anytime. **Includes unlimited uncoached open ice + the full Mental Edge program.** |
 | **Lab Membership Lite** | $99/mo | Unlimited uncoached open ice | No coached sessions. **No Mental Edge.** Not on the site yet. |
-| **Mental Edge** | $199 | 6-week cohort | Standalone, for non-members. Remote or in-person. |
+| **Mental Edge** | $199 | 6-week cohort | Standalone, for non-members. Remote or in-person. **Next cohort: Sun Jan 10 – Feb 21, 2027, Sundays 4:30 PM PT.** |
+
+> [!NOTE]
+> **Mental Edge cohort dates (update every cohort, roughly every two months).**
+> January 2027: Jan 10, 17, 24, 31, Feb 7, Feb 21. **No session Feb 14** — BC
+> Family Day long weekend, which is why six sessions end on the 21st rather
+> than the 14th. Checkout is TicketSnap `items/135`, unchanged.
+>
+> Dates appear in **six** places: `mental-edge.html` (the `#next-cohort` band),
+> `index.html` (What's Next card), `train.html` (price-sub + Available Remotely
+> callout), `services.html`, `faq.html` (two spots), and
+> `mental-edge-confirmation.html`. Change all six together.
+>
+> **Never describe a cohort as returning, relaunching or back by popular
+> demand.** Mental Edge is an established, ongoing program.
 
 > [!WARNING]
 > **Mental Edge is scoped to Lab Membership and Lab Plus only — never Lite.**

@@ -406,7 +406,18 @@
       .cohort-band { padding: 40px 6vw; }
       .cohort-when { flex-direction: column; gap: 6px; font-size: 14px; }
       .cohort-when i { display: none; }
-      .cohort-cta { width: 100%; text-align: center; }
+      /* The CTA label is long; .btn is nowrap with 4px tracking, which
+         overflows the button at phone widths. Let it wrap and tighten. */
+      .cohort-cta {
+        width: 100%;
+        text-align: center;
+        display: block;
+        white-space: normal;
+        letter-spacing: 2.5px;
+        font-size: 13px;
+        line-height: 1.45;
+        padding: 15px 18px;
+      }
     }
   </style>
 </head>

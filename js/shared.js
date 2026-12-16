@@ -13,6 +13,7 @@ const NAV_HTML = `
     <li><a href="about.html">About</a></li>
     <li><a href="faq.html">FAQ</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a href="members.html">Members</a></li>
     <li class="nav-social">
       <a href="https://instagram.com/thehockeylabofficial" class="nav-social-link nav-social-link--ig" target="_blank" rel="noopener" aria-label="Instagram">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
@@ -39,6 +40,7 @@ const NAV_HTML = `
     <li><a href="about.html">About</a></li>
     <li><a href="faq.html">FAQ</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a href="members.html">Members</a></li>
     <li><a href="get-started.html">Get Started</a></li>
   </ul>
   <a href="get-started.html" class="nav-btn-mobile">Get Started &rarr;</a>

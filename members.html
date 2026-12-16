@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Members | The Hockey Lab</title>
+  <meta name="description" content="Book sessions and manage your Hockey Lab account through our booking partner at the Express Performance Centre.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    /* ── MEMBERS ──────────────────────────────────────────────────────
+       Built mobile-first. Everything here is a plain link out to
+       TicketSnap in the same tab: no iframe (their login breaks inside
+       one in Safari) and no account system of our own.
+       ───────────────────────────────────────────────────────────── */
+    .mem-wrap {
+      min-height: calc(100vh - var(--nav-h));
+      padding: 120px 6vw 80px;
+      background: var(--dark);
+      display: flex;
+      justify-content: center;
+    }
+    .mem-inner { width: 100%; max-width: 560px; }
+
+    .mem-eyebrow {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .mem-wrap h1 {
+      font-family: 'Exo 2', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2.6rem, 11vw, 4.2rem);
+      line-height: 0.95;
+      text-transform: uppercase;
+      color: #fff;
+      margin: 0 0 22px;
+    }
+    .mem-lede {
+      color: var(--white-60);
+      font-size: 1rem;
+      line-height: 1.7;
+      margin: 0 0 40px;
+      max-width: 48ch;
+    }
+
+    /* ── THE THREE ACTIONS ── */
+    .mem-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+    .mem-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      width: 100%;
+      padding: 24px 26px;
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 1px solid var(--gold-border);
+      background: var(--dark-2);
+      color: #fff;
+      transition: background var(--transition), border-color var(--transition), transform 0.15s ease;
+    }
+    .mem-btn span.arrow { color: var(--gold); flex-shrink: 0; }
+    .mem-btn:hover {
+      background: var(--gold-dim);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+    .mem-btn:active { transform: translateY(0); }
+    .mem-btn--primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #080808;
+    }
+    .mem-btn--primary span.arrow { color: #080808; }
+    .mem-btn--primary:hover { background: #e6c200; border-color: #e6c200; }
+
+    /* ── FOOT OF PAGE ── */
+    .mem-foot {
+      border-top: 1px solid var(--white-08);
+      padding-top: 28px;
+    }
+    .mem-join {
+      font-size: 1rem;
+      color: var(--white-60);
+      margin: 0 0 18px;
+    }
+    .mem-join a {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px solid var(--gold-border);
+      transition: border-color var(--transition);
+    }
+    .mem-join a:hover { border-bottom-color: var(--gold); }
+    .mem-help {
+      font-size: 0.875rem;
+      color: var(--white-35);
+      line-height: 1.6;
+      margin: 0;
+    }
+    .mem-help a { color: var(--white-60); text-decoration: none; border-bottom: 1px solid var(--white-15); }
+    .mem-help a:hover { color: #fff; border-bottom-color: var(--white-35); }
+
+    /* ── WIDER SCREENS ── */
+    @media (min-width: 700px) {
+      .mem-wrap { padding: 150px 6vw 100px; }
+      .mem-btn { font-size: 17px; padding: 26px 30px; letter-spacing: 3px; }
+    }
+  </style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<main class="mem-wrap">
+  <div class="mem-inner">
+
+    <div class="mem-eyebrow">The Hockey Lab</div>
+    <h1>Members</h1>
+    <p class="mem-lede">Book sessions and manage your account through our booking partner at Express Performance Centre. Log in with the email you used when you purchased.</p>
+
+    <div class="mem-actions">
+      <a href="https://express.ticketsnap.ca/booking-event/338" class="mem-btn mem-btn--primary">
+        Book a Session <span class="arrow">&rarr;</span>
+      </a>
+      <a href="https://express.ticketsnap.ca/settings/my-bookings" class="mem-btn">
+        My Bookings <span class="arrow">&rarr;</span>
+      </a>
+      <a href="https://express.ticketsnap.ca/settings/user" class="mem-btn">
+        My Account <span class="arrow">&rarr;</span>
+      </a>
+    </div>
+
+    <div class="mem-foot">
+      <p class="mem-join">Not a member yet? <a href="train.html">See training options &rarr;</a></p>
+      <p class="mem-help">Trouble logging in? Text Grant at <a href="tel:+17783029245">(778)&nbsp;302-9245</a>.</p>
+    </div>
+
+  </div>
+</main>
+
+<div id="footer-placeholder"></div>
+
+<script src="js/shared.js"></script>
+</body>
+</html>

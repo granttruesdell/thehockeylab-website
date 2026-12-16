@@ -79,6 +79,8 @@ button { font-family: inherit; }
   align-items: center;
   gap: 32px;
   list-style: none;
+  /* Keeps the first link clear of the wordmark now that the row is longer. */
+  margin-left: 40px;
 }
 .nav-links a {
   font-family: 'Rajdhani', sans-serif;
@@ -87,6 +89,7 @@ button { font-family: inherit; }
   letter-spacing: 3px;
   text-transform: uppercase;
   text-decoration: none;
+  white-space: nowrap;
   color: var(--white-60);
   transition: color var(--transition);
   position: relative;
@@ -1227,6 +1230,26 @@ em { font-style: italic; }
   .grant-cta-col { display: none; }
   .cta-cards { grid-template-columns: 1fr; max-width: 480px; margin-left: auto; margin-right: auto; }
   .gap-grid { grid-template-columns: 1fr; gap: 48px; }
+}
+
+/* ── RESPONSIVE — NARROW DESKTOP ──
+   The nav row carries eight items (seven links + the CTA) above 768px,
+   where the hamburger has not taken over yet. Tighten the gap and the
+   tracking so nothing wraps or clips before the breakpoint. */
+@media (max-width: 1200px) {
+  .nav-links { gap: 20px; }
+}
+@media (max-width: 1100px) {
+  .nav-links { gap: 13px; }
+  .nav-links a { letter-spacing: 1.8px; }
+  .nav-links .nav-btn { padding-left: 16px; padding-right: 16px; }
+}
+/* Below ~900px the eight-item row runs past the CTA, so hand the nav to
+   the hamburger here instead of at the 768px layout breakpoint. Only the
+   nav moves; the rest of the page keeps its desktop layout to 768. */
+@media (max-width: 960px) {
+  .nav-links { display: none; }
+  .nav-hamburger { display: flex; }
 }
 
 /* ── RESPONSIVE — MOBILE ── */

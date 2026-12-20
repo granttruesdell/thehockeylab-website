@@ -85,7 +85,7 @@ const FOOTER_HTML = `
       <div class="footer-col-title">Train With Us</div>
       <ul>
         <li><a href="get-started.html#free-trial-booking">Free Trial Session</a></li>
-        <li><a href="train.html#dropin">Drop-In ($75)</a></li>
+        <li><a href="train.html#dropin">Drop-In (from $60)</a></li>
         <li><a href="train.html#packs">Lab Pack 5 ($325)</a></li>
         <li><a href="train.html#packs">Lab Pack 10 ($600)</a></li>
         <li><a href="train.html#membership">Lab Membership ($249/mo)</a></li>

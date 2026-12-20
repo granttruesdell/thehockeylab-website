@@ -238,6 +238,69 @@
     .ladder-table tr:hover td { background: rgba(255,215,0,0.02); }
     .ladder-table td:first-child { color: #fff; font-weight: 500; }
 
+    /* ── DROP-IN DISCOVERABILITY ──────────────────────────────────
+       Drop-in used to sit sixth in the sub-nav with nothing above the
+       fold pointing at it, and the hero said the three offers were the
+       whole menu. This strip and the accented sub-nav link give a
+       one-session visitor somewhere to go immediately.
+       ─────────────────────────────────────────────────────────── */
+    .ph-sub-link {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px solid var(--gold-border);
+      transition: border-color var(--transition);
+    }
+    .ph-sub-link:hover { border-bottom-color: var(--gold); }
+
+    .sp-link--hot { color: var(--gold); }
+    .sp-link--hot::before {
+      content: '';
+      display: inline-block;
+      width: 5px; height: 5px;
+      margin-right: 8px;
+      vertical-align: middle;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+
+    .dropin-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 18px var(--pad-x);
+      background: var(--gold-dim);
+      border-bottom: 1px solid var(--gold-border);
+      text-decoration: none;
+      transition: background var(--transition);
+    }
+    .dropin-strip:hover { background: rgba(255,215,0,0.12); }
+    .ds-copy {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: var(--white-60);
+    }
+    .ds-copy strong { color: #fff; font-weight: 600; }
+    .ds-cta {
+      flex-shrink: 0;
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+    @media (max-width: 700px) {
+      .dropin-strip {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 16px var(--pad-x);
+      }
+      .ds-copy { font-size: 0.9rem; }
+    }
+
     @media (max-width: 768px) {
       .ph-inner { grid-template-columns: 1fr; gap: 24px; }
       .prog-layout { grid-template-columns: 1fr; gap: 40px; }
@@ -255,7 +318,7 @@
       <div class="t-eyebrow">Express Performance Centre &nbsp;&middot;&nbsp; Now Open</div>
       <h1 class="ph-h">THREE<br><span>OFFERS.</span></h1>
     </div>
-    <p class="ph-sub reveal-right">A free trial to get in the room. Lab Packs for athletes who want flexibility. A Lab Membership for athletes who want consistency. That is the entire menu.</p>
+    <p class="ph-sub reveal-right">A free trial to get in the room. Lab Packs for athletes who want flexibility. A Lab Membership for athletes who want consistency. And if you only want a single session, <a href="#book-dropin" class="ph-sub-link">coached drop-ins start at $60</a>.</p>
   </div>
 </div>
 
@@ -267,10 +330,16 @@
     <a href="#membership" class="sp-link">Lab Membership</a>
     <a href="#plus" class="sp-link">Lab Membership Plus</a>
     <a href="#lite" class="sp-link">Lab Lite</a>
-    <a href="#dropin" class="sp-link">Drop-In</a>
+    <a href="#dropin" class="sp-link sp-link--hot">Drop-In</a>
     <a href="#mental-edge-offer" class="sp-link">Mental Edge</a>
   </div>
 </div>
+
+<!-- QUICK DROP-IN ENTRY -->
+<a href="#book-dropin" class="dropin-strip">
+  <span class="ds-copy"><strong>Just want one session?</strong> Coached drop-ins from $60. Live calendar &mdash; book in under a minute.</span>
+  <span class="ds-cta">See Open Times &rarr;</span>
+</a>
 
 <!-- FREE TRIAL -->
 <div id="trial" class="prog-anchor"></div>
@@ -429,7 +498,7 @@
       <div class="prog-big-name">LAB <span>LITE</span></div>
       <div class="prog-tagline">Unlimited Open Ice. No Coaching.</div>
       <p class="prog-desc">For athletes who already know what they need to work on and just want somewhere to do it. Unlimited uncoached access to the synthetic ice, as often as you want, for a flat monthly rate.</p>
-      <p class="prog-desc"><strong>This tier does not include coached sessions or the Mental Edge program.</strong> If you want Grant on the ice with your athlete, that is the Lab Membership at $249/month, or a $75 coached drop-in any time.</p>
+      <p class="prog-desc"><strong>This tier does not include coached sessions or the Mental Edge program.</strong> If you want Grant on the ice with your athlete, that is the Lab Membership at $249/month, or a coached drop-in any time &mdash; $60 for 30 minutes, $75 for 45.</p>
       <div class="price-block">
         <div class="price-lbl">Monthly</div>
         <div class="price-num">$99 <em>/ mo</em></div>
@@ -445,7 +514,7 @@
       <div class="inc-list">
         <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>Unlimited Open Ice</strong>Book the synthetic ice on your own as often as you like. Shooters welcome. Uncoached drop-in is $20 for 30 minutes, so Lab Lite pays for itself at five visits a month.</div></div>
         <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>Booked Online</strong>Same live calendar as everything else at the Lab. Pick a slot and go.</div></div>
-        <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>No Coached Sessions</strong>This is ice time, not coaching. Lab Lite members can still book coached drop-ins at $75 or move up to a Lab Membership at any time.</div></div>
+        <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>No Coached Sessions</strong>This is ice time, not coaching. Lab Lite members can still book coached drop-ins at $60 for 30 minutes or $75 for 45, or move up to a Lab Membership at any time.</div></div>
         <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>Month-to-Month</strong>Billed monthly with no long-term contract. Cancel anytime.</div></div>
       </div>
       <div class="session-cards">
@@ -464,12 +533,17 @@
       <div class="prog-level-tag"><div class="plt-text">Book Online</div></div>
       <div class="prog-big-name">DROP-<span>IN</span></div>
       <div class="prog-tagline">Coached Or On Your Own. Booked Online.</div>
-      <p class="prog-desc">Two ways to get on the synthetic ice without a pack or a membership. Book a coached session with Grant, or take an uncoached slot and put in your own work. Pick a time below &mdash; the calendar is live.</p>
+      <p class="prog-desc">Three ways to get on the synthetic ice without a pack or a membership. Book a full coached session with Grant, a shorter 30-minute coached session, or take an uncoached slot and put in your own work. Pick a time below &mdash; the calendar is live.</p>
       <p class="prog-desc">Drop-in is the baseline rate. Lab Packs and memberships exist because they offer better value &mdash; but if you just want ice time, the door is open.</p>
       <div class="price-block">
         <div class="price-lbl">Coached</div>
         <div class="price-num">$75 <em>/ 45 min</em></div>
         <div class="price-sub">On the ice with Coach Grant</div>
+      </div>
+      <div class="price-block" style="margin-top:14px;">
+        <div class="price-lbl">Coached &mdash; Short</div>
+        <div class="price-num">$60 <em>/ 30 min</em></div>
+        <div class="price-sub">Same coaching, half the clock</div>
       </div>
       <div class="price-block" style="margin-top:14px;">
         <div class="price-lbl">Uncoached</div>
@@ -485,11 +559,12 @@
       <div class="inc-label">What's Included</div>
       <div class="inc-list">
         <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>Coached &mdash; 45 Minutes with Grant</strong>Same coaching, same synthetic ice, same four-pillar system, without a pack or a membership behind it.</div></div>
+        <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>Coached &mdash; 30 Minutes with Grant</strong>$60 for a focused half-hour. Good for younger athletes, in-season maintenance, or anyone fitting a session around a game day.</div></div>
         <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>Uncoached &mdash; 30 Minutes of Open Ice</strong>$20 for the surface on your own. Shooters, stickhandling, or anyone who just wants reps without coaching.</div></div>
         <div class="inc-item"><div class="inc-dot"><div class="inc-dot-inner"></div></div><div class="inc-text"><strong>Post-Session Feedback</strong>You'll leave knowing what you worked on and what to focus on next.</div></div>
       </div>
       <div class="session-cards">
-        <div class="sc"><div class="sc-title">Value Comparison</div><div class="sc-text">Drop-in: $75/session. Lab Pack 5: $65/session. Lab Pack 10: $60/session. Memberships work out to $50&ndash;$62 per coached session depending on the month, and add unlimited open ice and the Mental Edge program on top.</div></div>
+        <div class="sc"><div class="sc-title">Value Comparison</div><div class="sc-text">Coached drop-in: $75 for 45 minutes, or $60 for 30. Lab Pack 5: $65/session. Lab Pack 10: $60/session. Memberships work out to $50&ndash;$62 per coached session depending on the month, and add unlimited open ice and the Mental Edge program on top.</div></div>
         <div class="sc"><div class="sc-title">Availability</div><div class="sc-text">Booked online from the live calendar, up to 60 days out. Members and pack holders have priority scheduling.</div></div>
       </div>
     </div>
@@ -569,7 +644,9 @@
         </tr>
       </thead>
       <tbody>
-        <tr><td>Drop-In</td><td>$75</td><td>$75</td><td>None — walk in</td></tr>
+        <tr><td>Drop-In &mdash; Coached, 45 min</td><td>$75</td><td>$75</td><td>None &mdash; book online</td></tr>
+        <tr><td>Drop-In &mdash; Coached, 30 min</td><td>$60</td><td>$60</td><td>None &mdash; book online</td></tr>
+        <tr><td>Drop-In &mdash; Uncoached, 30 min</td><td>$20</td><td>$20</td><td>None &mdash; book online</td></tr>
         <tr><td>Lab Pack 5</td><td>$325</td><td>$65</td><td>None — 6-month window</td></tr>
         <tr><td>Lab Pack 10</td><td>$600</td><td>$60</td><td>None — 6-month window</td></tr>
         <tr><td>Lab Membership Lite</td><td>$99/mo</td><td>Open ice only &mdash; no coaching</td><td>Month-to-month</td></tr>

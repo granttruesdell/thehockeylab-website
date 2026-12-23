@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>On-Ice Goalie Coaching | The Hockey Lab | Coquitlam, BC</title>
+  <meta name="description" content="Professional on-ice goalie coaching with Grant Truesdell — private and semi-private sessions, team practice goalie coaching, and association development programs. From $150/hour. Coquitlam, BC.">
+  <link rel="canonical" href="https://thehockeylabofficial.com/on-ice">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    .oi-hero {
+      position: relative; padding: 150px 24px 70px; text-align: center;
+      border-bottom: 1px solid #1a1a1a; overflow: hidden; background: #0a0a0a;
+    }
+    .oi-hero-img {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; opacity: 0.3; filter: grayscale(0.25);
+    }
+    .oi-hero::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(10,10,10,0.75) 0%, rgba(10,10,10,0.55) 45%, #0a0a0a 100%);
+    }
+    .oi-hero-inner { position: relative; z-index: 2; max-width: 820px; margin: 0 auto; }
+    .oi-eyebrow {
+      font-size: 0.72rem; letter-spacing: 0.18em; color: #FFD700;
+      text-transform: uppercase; margin-bottom: 14px; font-weight: 700;
+    }
+    .oi-hero h1 {
+      font-family: 'Exo 2', sans-serif; font-size: clamp(2.1rem, 6vw, 3.9rem);
+      font-weight: 900; text-transform: uppercase; line-height: 1.05;
+      color: #fff; margin: 0 0 18px; letter-spacing: -0.01em;
+    }
+    .oi-hero h1 span { color: #FFD700; }
+    .oi-hero p { font-size: 1.05rem; color: #ccc; line-height: 1.7; margin: 0 auto 28px; max-width: 620px; }
+    .oi-hero-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+    /* Lab vs on-ice — the distinction has to be unmissable */
+    .oi-compare { max-width: 1000px; margin: 0 auto; padding: 64px 24px 10px; }
+    .oi-compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .oi-col {
+      border: 1px solid #1f1f1f; background: #0d0d0d; padding: 26px 24px; border-radius: 2px;
+    }
+    .oi-col.is-ice { border-color: #FFD700; }
+    .oi-col-tag {
+      font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase;
+      font-weight: 800; margin-bottom: 10px; color: #888;
+    }
+    .oi-col.is-ice .oi-col-tag { color: #FFD700; }
+    .oi-col h3 {
+      font-family: 'Exo 2', sans-serif; font-size: 1.25rem; font-weight: 800;
+      text-transform: uppercase; color: #fff; margin: 0 0 10px;
+    }
+    .oi-col p { color: #9a9a9a; font-size: 0.93rem; line-height: 1.65; margin: 0 0 12px; }
+    .oi-col ul { margin: 0; padding-left: 18px; }
+    .oi-col li { color: #bbb; font-size: 0.88rem; line-height: 1.75; }
+
+    .oi-section { max-width: 1100px; margin: 0 auto; padding: 60px 24px 20px; }
+    .oi-label {
+      font-size: 0.7rem; letter-spacing: 0.18em; color: #FFD700;
+      text-transform: uppercase; font-weight: 700; margin-bottom: 10px;
+    }
+    .oi-section h2 {
+      font-family: 'Exo 2', sans-serif; font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 900; text-transform: uppercase; color: #fff; margin: 0 0 12px;
+    }
+    .oi-section > p.oi-sub { color: #999; max-width: 640px; line-height: 1.7; margin: 0 0 34px; }
+
+    .oi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .oi-card {
+      border: 1px solid #1f1f1f; background: #0d0d0d; padding: 28px 26px;
+      display: flex; flex-direction: column; transition: border-color .2s, transform .2s;
+    }
+    .oi-card:hover { border-color: #FFD700; transform: translateY(-3px); }
+    .oi-card-tag {
+      font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase;
+      color: #FFD700; font-weight: 800; margin-bottom: 10px;
+    }
+    .oi-card h3 {
+      font-family: 'Exo 2', sans-serif; font-size: 1.3rem; font-weight: 800;
+      text-transform: uppercase; color: #fff; margin: 0 0 8px; line-height: 1.2;
+    }
+    .oi-rate {
+      font-family: 'Exo 2', sans-serif; font-size: 1.5rem; font-weight: 900;
+      color: #FFD700; margin: 0 0 4px;
+    }
+    .oi-rate span { font-size: 0.8rem; font-weight: 600; color: #888; letter-spacing: 0.02em; }
+    .oi-rate-note { font-size: 0.78rem; color: #777; margin: 0 0 16px; }
+    .oi-card p.oi-desc { color: #a5a5a5; font-size: 0.93rem; line-height: 1.68; margin: 0 0 16px; }
+    .oi-card ul { margin: 0 0 20px; padding-left: 18px; }
+    .oi-card li { color: #bbb; font-size: 0.87rem; line-height: 1.8; }
+    .oi-card .oi-card-cta { margin-top: auto; }
+
+    .oi-note {
+      max-width: 1100px; margin: 26px auto 0; padding: 0 24px;
+      color: #777; font-size: 0.85rem; line-height: 1.7;
+    }
+
+    .oi-request {
+      max-width: 900px; margin: 70px auto 0; padding: 48px 32px;
+      border: 1px solid #FFD700; background: #0d0d0d; text-align: center;
+    }
+    .oi-request h2 {
+      font-family: 'Exo 2', sans-serif; font-size: clamp(1.5rem, 4vw, 2.2rem);
+      font-weight: 900; text-transform: uppercase; color: #fff; margin: 0 0 14px;
+    }
+    .oi-request p { color: #aaa; line-height: 1.7; max-width: 540px; margin: 0 auto 24px; }
+    .oi-contact { margin-top: 18px; font-size: 0.88rem; color: #888; line-height: 1.9; }
+    .oi-contact a { color: #FFD700; text-decoration: none; }
+    .oi-contact a:hover { text-decoration: underline; }
+
+    .oi-photo-band { max-width: 1100px; margin: 60px auto 0; padding: 0 24px; }
+    .oi-photo-band img {
+      width: 100%; height: 340px; object-fit: cover; display: block;
+      border: 1px solid #1f1f1f; filter: grayscale(0.15);
+    }
+    .oi-photo-cap { color: #666; font-size: 0.78rem; margin-top: 10px; text-align: center; }
+
+    @media (max-width: 860px) {
+      .oi-compare-grid, .oi-grid { grid-template-columns: 1fr; }
+      .oi-hero { padding: 120px 20px 54px; }
+      .oi-request { margin-top: 50px; padding: 36px 22px; }
+      .oi-photo-band img { height: 220px; }
+      .oi-hero-cta .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body class="page-top">
+  <div id="nav-placeholder"></div>
+
+  <!-- ── HERO ── -->
+  <section class="oi-hero">
+    <img src="images/grant-onice-coaching.webp" alt="Grant Truesdell coaching a goalie on the ice" class="oi-hero-img">
+    <div class="oi-hero-inner">
+      <div class="oi-eyebrow">On-Ice Goalie Coaching</div>
+      <h1>Real Ice. <span>Real Game Speed.</span></h1>
+      <p>Professional on-ice goalie instruction with Grant Truesdell — lead goalie coach for Coquitlam HC AAA and Tri-City Express U16 AAA. Private sessions, small groups, team practices and association programs, at your rink or ours.</p>
+      <div class="oi-hero-cta">
+        <a class="btn btn-gold" href="development-consultation.html">Request On-Ice Training &rarr;</a>
+        <a class="btn btn-outline" href="#services">See Rates</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── LAB vs ON-ICE ── -->
+  <section class="oi-compare">
+    <div class="oi-compare-grid">
+      <div class="oi-col">
+        <div class="oi-col-tag">At the Lab</div>
+        <h3>Synthetic Ice Training</h3>
+        <p>Our Coquitlam facility. Booked online, available year-round, no rink to rent.</p>
+        <ul>
+          <li>30-minute private coached sessions</li>
+          <li>Fixed pricing &mdash; drop-ins, Lab Packs, memberships</li>
+          <li>Technical work, repetition and video review</li>
+          <li>Book instantly from the live calendar</li>
+        </ul>
+      </div>
+      <div class="oi-col is-ice">
+        <div class="oi-col-tag">At the Rink</div>
+        <h3>On-Ice Coaching</h3>
+        <p>Traditional ice. Hourly coaching, scheduled around available ice time.</p>
+        <ul>
+          <li>Flexible session lengths</li>
+          <li>Hourly rates, plus ice rental where it applies</li>
+          <li>Full-speed movement, tracking and game application</li>
+          <li>Arranged by request, subject to ice availability</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="oi-section" id="services">
+    <div class="oi-label">What We Offer</div>
+    <h2>Four Ways to Work On Ice</h2>
+    <p class="oi-sub">Goalie-led coaching built on the same four pillars as the Lab &mdash; Movement, Tracking, Execution and Mindset &mdash; applied at full ice and full speed.</p>
+
+    <div class="oi-grid">
+
+      <div class="oi-card">
+        <div class="oi-card-tag">Individual</div>
+        <h3>Private On-Ice Training</h3>
+        <div class="oi-rate">$150 <span>/ hour</span></div>
+        <p class="oi-rate-note">Plus applicable ice rental costs.</p>
+        <p class="oi-desc">One goalie, one coach, full ice. Technical development taken to game speed, with everything built around that athlete's development plan.</p>
+        <ul>
+          <li>Movement, tracking and execution at full ice</li>
+          <li>Game-specific application and reads</li>
+          <li>Session structured to the athlete, not a drill sheet</li>
+        </ul>
+        <div class="oi-card-cta"><a class="btn btn-outline" href="development-consultation.html">Request a Session &rarr;</a></div>
+      </div>
+
+      <div class="oi-card">
+        <div class="oi-card-tag">Small Group</div>
+        <h3>Semi-Private On-Ice Training</h3>
+        <div class="oi-rate">Custom <span>pricing</span></div>
+        <p class="oi-rate-note">Based on group size and ice rental.</p>
+        <p class="oi-desc">Two or more goalies sharing coaching and ice costs, while still getting individual feedback. The most economical way onto full ice.</p>
+        <ul>
+          <li>Coaching and ice costs split across the group</li>
+          <li>Individualized feedback for every goalie</li>
+          <li>Competitive reps against goalies at a similar level</li>
+        </ul>
+        <div class="oi-card-cta"><a class="btn btn-outline" href="development-consultation.html">Ask About Group Rates &rarr;</a></div>
+      </div>
+
+      <div class="oi-card">
+        <div class="oi-card-tag">Teams</div>
+        <h3>Team Practice Goalie Coaching</h3>
+        <div class="oi-rate">From $150 <span>/ hour</span></div>
+        <p class="oi-rate-note">Ice provided by the team.</p>
+        <p class="oi-desc">Dedicated goalie instruction inside your team's existing practice, coordinated with your coaching staff so the goalies get specialist attention without losing practice flow.</p>
+        <ul>
+          <li>Works within your existing practice plan</li>
+          <li>Coordinated directly with team coaching staff</li>
+          <li>No extra ice cost &mdash; the team already has the slot</li>
+        </ul>
+        <div class="oi-card-cta"><a class="btn btn-outline" href="development-consultation.html">Book for Your Team &rarr;</a></div>
+      </div>
+
+      <div class="oi-card">
+        <div class="oi-card-tag">Associations</div>
+        <h3>Team &amp; Association Programs</h3>
+        <div class="oi-rate">Custom <span>quote</span></div>
+        <p class="oi-rate-note">Scoped to your season and goalie group.</p>
+        <p class="oi-desc">Recurring goalie development across a team, division or association &mdash; the kind of programme Grant already runs for Coquitlam HC and the Tri-City Express.</p>
+        <ul>
+          <li>Season-long or block development programmes</li>
+          <li>Goalie clinics and mentorship</li>
+          <li>Coach education and curriculum support</li>
+        </ul>
+        <div class="oi-card-cta"><a class="btn btn-outline" href="development-consultation.html">Request a Quote &rarr;</a></div>
+      </div>
+
+    </div>
+  </section>
+
+  <p class="oi-note">All on-ice sessions are subject to scheduling and ice availability. On-ice coaching is booked by request &mdash; it is not part of the Lab's online checkout, and Lab Packs and memberships do not apply to it.</p>
+
+  <!-- ── PHOTO ── -->
+  <div class="oi-photo-band">
+    <img src="images/grant-onice-instruction.webp" alt="Grant Truesdell giving on-ice goalie instruction at a rink">
+    <p class="oi-photo-cap">Grant working with goalies on ice.</p>
+  </div>
+
+  <!-- ── REQUEST ── -->
+  <section class="oi-request">
+    <h2>Request On-Ice Training</h2>
+    <p>Tell us the athlete, the rink and roughly what you are after. Grant will come back with availability and a quote.</p>
+    <a class="btn btn-gold" href="development-consultation.html">Request On-Ice Training &rarr;</a>
+    <div class="oi-contact">
+      Or reach Grant directly &mdash; <a href="tel:+17783029245">(778)&nbsp;302-9245</a> &middot; <a href="mailto:info@thehockeylabofficial.com">info@thehockeylabofficial.com</a>
+    </div>
+  </section>
+
+  <div style="height:70px"></div>
+
+  <div id="footer-placeholder"></div>
+  <div id="mobile-cta-placeholder"></div>
+  <script src="js/shared.js"></script>
+</body>
+</html>

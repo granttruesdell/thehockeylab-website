@@ -8,6 +8,7 @@ const NAV_HTML = `
   <a href="index.html" class="nav-logo" onclick="if(window.location.pathname.endsWith('index.html')||window.location.pathname==='/'){window.scrollTo({top:0,behavior:'smooth'});return false;}">THE HOCKEY <span>LAB</span></a>
   <ul class="nav-links">
     <li><a href="train.html">Train With Us</a></li>
+    <li><a href="on-ice.html">On-Ice</a></li>
     <li><a href="mental-edge.html">Mental Edge</a></li>
     <li><a href="method.html">The Method</a></li>
     <li><a href="about.html">About</a></li>
@@ -35,6 +36,7 @@ const NAV_HTML = `
   <ul class="nav-mobile-links">
     <li><a href="index.html">Home</a></li>
     <li><a href="train.html">Train With Us</a></li>
+    <li><a href="on-ice.html">On-Ice</a></li>
     <li><a href="mental-edge.html">Mental Edge</a></li>
     <li><a href="method.html">The Method</a></li>
     <li><a href="about.html">About</a></li>
@@ -85,12 +87,13 @@ const FOOTER_HTML = `
       <div class="footer-col-title">Train With Us</div>
       <ul>
         <li><a href="get-started.html#free-trial-booking">Free Training Session</a></li>
-        <li><a href="train.html#dropin">Drop-In (from $60)</a></li>
-        <li><a href="train.html#packs">Lab Pack 5 ($325)</a></li>
-        <li><a href="train.html#packs">Lab Pack 10 ($600)</a></li>
+        <li><a href="train.html#dropin">Coached Drop-In ($60)</a></li>
+        <li><a href="train.html#packs">Lab Pack 5 ($275)</a></li>
+        <li><a href="train.html#packs">Lab Pack 10 ($525)</a></li>
         <li><a href="train.html#membership">Lab Membership ($249/mo)</a></li>
         <li><a href="train.html#plus">Lab Membership Plus ($499/mo)</a></li>
         <li><a href="mental-edge.html">Mental Edge ($199)</a></li>
+        <li><a href="on-ice.html">On-Ice Coaching (from $150/hr)</a></li>
       </ul>
     </div>
     <div class="footer-col">

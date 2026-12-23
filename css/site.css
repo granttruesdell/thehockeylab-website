@@ -1233,21 +1233,21 @@ em { font-style: italic; }
 }
 
 /* ── RESPONSIVE — NARROW DESKTOP ──
-   The nav row carries eight items (seven links + the CTA) above 768px,
+   The nav row carries nine items (eight links + the CTA) above 768px,
    where the hamburger has not taken over yet. Tighten the gap and the
    tracking so nothing wraps or clips before the breakpoint. */
-@media (max-width: 1200px) {
+@media (max-width: 1340px) {
   .nav-links { gap: 20px; }
 }
-@media (max-width: 1100px) {
+@media (max-width: 1240px) {
   .nav-links { gap: 13px; }
   .nav-links a { letter-spacing: 1.8px; }
   .nav-links .nav-btn { padding-left: 16px; padding-right: 16px; }
 }
-/* Below ~900px the eight-item row runs past the CTA, so hand the nav to
-   the hamburger here instead of at the 768px layout breakpoint. Only the
-   nav moves; the rest of the page keeps its desktop layout to 768. */
-@media (max-width: 960px) {
+/* The nav row is nine items wide. Below ~1120px it runs past the Get
+   Started button, so hand the nav to the hamburger here rather than at
+   the 768px layout breakpoint. The rest of the page keeps desktop to 768. */
+@media (max-width: 1120px) {
   .nav-links { display: none; }
   .nav-hamburger { display: flex; }
 }

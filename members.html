@@ -118,6 +118,48 @@
     .mem-help a { color: var(--white-60); text-decoration: none; border-bottom: 1px solid var(--white-15); }
     .mem-help a:hover { color: #fff; border-bottom-color: var(--white-35); }
 
+    /* ── LIVE BOOKING EMBED ──
+       TicketSnap serves /embed/booking/338 with
+       frame-ancestors 'self' https://thehockeylabofficial.com, so this
+       frames only on the live domain — it is blocked on localhost.
+       The embed itself needs no login: it shows availability and then
+       opens TicketSnap in a new tab to finish, which is why framing it
+       does not hit the Safari in-iframe login problem. It renders on a
+       light background, so it sits in its own white panel on purpose. */
+    .mem-book {
+      margin: 0 0 40px;
+    }
+    .mem-book-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin: 0 0 12px;
+    }
+    .mem-book-frame {
+      background: #fff;
+      border: 1px solid var(--white-15);
+      border-radius: 4px;
+      overflow: hidden;
+      line-height: 0;
+    }
+    .mem-book-frame iframe {
+      width: 100%;
+      height: 760px;
+      border: 0;
+      display: block;
+    }
+    .mem-book-note {
+      font-size: 0.8rem;
+      color: var(--white-35);
+      line-height: 1.6;
+      margin: 10px 0 0;
+    }
+    @media (min-width: 700px) {
+      .mem-book-frame iframe { height: 620px; }
+    }
+
     /* ── WIDER SCREENS ── */
     @media (min-width: 700px) {
       .mem-wrap { padding: 150px 6vw 100px; }
@@ -136,9 +178,20 @@
     <h1>Members</h1>
     <p class="mem-lede">Book sessions and manage your account through our booking partner at Express Performance Centre. Log in with the email you used when you purchased.</p>
 
+    <div class="mem-book">
+      <p class="mem-book-label">Open Times</p>
+      <div class="mem-book-frame">
+        <iframe src="https://express.ticketsnap.ca/embed/booking/338"
+                title="Book a session at The Hockey Lab"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <p class="mem-book-note">Pick a time and TicketSnap opens in a new tab to finish. You will be asked to sign in there &mdash; your session and time carry across.</p>
+    </div>
+
     <div class="mem-actions">
       <a href="https://express.ticketsnap.ca/booking-event/338" class="mem-btn mem-btn--primary">
-        Book a Session <span class="arrow">&rarr;</span>
+        All Booking Options <span class="arrow">&rarr;</span>
       </a>
       <a href="https://express.ticketsnap.ca/settings/my-bookings" class="mem-btn">
         My Bookings <span class="arrow">&rarr;</span>

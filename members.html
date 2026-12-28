@@ -181,9 +181,11 @@
     <div class="mem-book">
       <p class="mem-book-label">Open Times</p>
       <div class="mem-book-frame">
+        <!-- Not loading="lazy": this is the point of the page and sits near
+             the top, and the embed takes several seconds to paint. Deferring
+             the fetch until scroll left it blank for ~16s on test. -->
         <iframe src="https://express.ticketsnap.ca/embed/booking/338"
                 title="Book a session at The Hockey Lab"
-                loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <p class="mem-book-note">Pick a time and TicketSnap opens in a new tab to finish. You will be asked to sign in there &mdash; your session and time carry across.</p>

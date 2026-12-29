@@ -165,12 +165,12 @@
 
 [[redirects]]
   from = "/pack"
-  to = "/claim-lab-pack"
+  to = "/claim-lab-pack.html"
   status = 200
 
 [[redirects]]
   from = "/tickets"
-  to = "/claim-express-tickets"
+  to = "/claim-express-tickets.html"
   status = 200
 
 # The combined two-prize page was replaced when the prizes were split across

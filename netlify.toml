@@ -2,6 +2,154 @@
   publish = "."
   functions = "netlify/functions"
 
+# ─────────────────────────────────────────────────────────────────────
+# CANONICAL URLS
+#
+# Every page is served at its extensionless URL. Netlify resolves those
+# from the .html files natively, so no rewrite rule is needed for it —
+# the 200 rewrites that used to live here are gone, because they made
+# /train and /train.html both answer 200 and Google indexed both.
+#
+# These 301s send the .html form to the canonical one. force = true is
+# required: without it Netlify serves the matching file and never
+# reaches the rule. Each page also carries a self-referencing
+# <link rel="canonical"> as a second signal.
+# ─────────────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/train.html"
+  to = "/train"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/get-started.html"
+  to = "/get-started"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/on-ice.html"
+  to = "/on-ice"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mental-edge.html"
+  to = "/mental-edge"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services.html"
+  to = "/services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/method.html"
+  to = "/method"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq.html"
+  to = "/faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book.html"
+  to = "/book"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/members.html"
+  to = "/members"
+  status = 301
+  force = true
+
+# ─────────────────────────────────────────────────────────────────────
+# RETIRED PAGES
+#
+# The launch pages still advertise Charter pricing that no longer
+# exists and carry live Square payment links. They are retired to the
+# current training page rather than left to be found.
+# ─────────────────────────────────────────────────────────────────────
+
+[[redirects]]
+  from = "/launch"
+  to = "/train"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/launch.html"
+  to = "/train"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/launch-v2"
+  to = "/train"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/launch-v2.html"
+  to = "/train"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/early-bird"
+  to = "/train"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/early-bird.html"
+  to = "/train"
+  status = 301
+  force = true
+
+# The archive folder is inside the publish directory, so its pages were
+# being served and indexed with retired Charter pricing and live Square
+# links. Send the whole folder to the current training page.
+[[redirects]]
+  from = "/_archive/*"
+  to = "/train"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/programs"
+  to = "/train"
+  status = 301
+
+# ─────────────────────────────────────────────────────────────────────
+# SHORT LINKS — printed cards, QR codes, emails
+# ─────────────────────────────────────────────────────────────────────
+
 # Google review link. Kept here so it can be updated in one place if Google
 # ever changes the URL: every email, QR code and printed card points at /review.
 [[redirects]]
@@ -17,12 +165,12 @@
 
 [[redirects]]
   from = "/pack"
-  to = "/claim-lab-pack.html"
+  to = "/claim-lab-pack"
   status = 200
 
 [[redirects]]
   from = "/tickets"
-  to = "/claim-express-tickets.html"
+  to = "/claim-express-tickets"
   status = 200
 
 # The combined two-prize page was replaced when the prizes were split across
@@ -36,66 +184,6 @@
   from = "/win"
   to = "/pack"
   status = 302
-
-[[redirects]]
-  from = "/waitlist"
-  to = "/waitlist.html"
-  status = 200
-
-[[redirects]]
-  from = "/programs"
-  to = "/train.html"
-  status = 301
-
-[[redirects]]
-  from = "/train"
-  to = "/train.html"
-  status = 200
-
-[[redirects]]
-  from = "/get-started"
-  to = "/get-started.html"
-  status = 200
-
-[[redirects]]
-  from = "/faq"
-  to = "/faq.html"
-  status = 200
-
-[[redirects]]
-  from = "/contact"
-  to = "/contact.html"
-  status = 200
-
-[[redirects]]
-  from = "/book"
-  to = "/book.html"
-  status = 200
-
-[[redirects]]
-  from = "/method"
-  to = "/method.html"
-  status = 200
-
-[[redirects]]
-  from = "/mental-edge"
-  to = "/mental-edge.html"
-  status = 200
-
-[[redirects]]
-  from = "/about"
-  to = "/about.html"
-  status = 200
-
-[[redirects]]
-  from = "/success"
-  to = "/success.html"
-  status = 200
-
-[[redirects]]
-  from = "/meet-grant"
-  to = "/meet-grant.html"
-  status = 200
 
 [[headers]]
   for = "/*"

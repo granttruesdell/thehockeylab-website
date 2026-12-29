@@ -1,0 +1,36 @@
+# The Hockey Lab — thehockeylabofficial.com
+
+User-agent: *
+Allow: /
+
+# Post-purchase receipts, private member pages, intake forms and
+# retired campaign pages. All also carry a noindex meta tag; these
+# lines stop them being crawled in the first place.
+Disallow: /members
+Disallow: /meet-grant
+Disallow: /booking-preview
+Disallow: /development-consultation
+Disallow: /mental-edge-consultation
+Disallow: /claim-lab-pack
+Disallow: /claim-express-tickets
+Disallow: /camp-confirmation
+Disallow: /camp-registration
+Disallow: /charter-confirmation
+Disallow: /free-trial-confirmation
+Disallow: /lab-pack-5-confirmation
+Disallow: /lab-pack-10-confirmation
+Disallow: /mental-edge-confirmation
+Disallow: /single-session-confirmation
+Disallow: /young-cup-charter-confirmation
+Disallow: /success
+Disallow: /waiver
+Disallow: /waitlist
+Disallow: /launch
+Disallow: /launch-v2
+Disallow: /early-bird
+Disallow: /_archive/
+
+# Netlify functions are an API, not content.
+Disallow: /.netlify/
+
+Sitemap: https://thehockeylabofficial.com/sitemap.xml

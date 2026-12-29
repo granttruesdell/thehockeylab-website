@@ -5,16 +5,16 @@
 // ── NAV HTML ──
 const NAV_HTML = `
 <nav class="site-nav" id="site-nav">
-  <a href="index.html" class="nav-logo" onclick="if(window.location.pathname.endsWith('index.html')||window.location.pathname==='/'){window.scrollTo({top:0,behavior:'smooth'});return false;}">THE HOCKEY <span>LAB</span></a>
+  <a href="/" class="nav-logo" onclick="if(window.location.pathname.endsWith('index.html')||window.location.pathname==='/'){window.scrollTo({top:0,behavior:'smooth'});return false;}">THE HOCKEY <span>LAB</span></a>
   <ul class="nav-links">
-    <li><a href="train.html">Train With Us</a></li>
-    <li><a href="on-ice.html">On-Ice</a></li>
-    <li><a href="mental-edge.html">Mental Edge</a></li>
-    <li><a href="method.html">The Method</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="faq.html">FAQ</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="members.html">Members</a></li>
+    <li><a href="/train">Train With Us</a></li>
+    <li><a href="/on-ice">On-Ice</a></li>
+    <li><a href="/mental-edge">Mental Edge</a></li>
+    <li><a href="/method">The Method</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/faq">FAQ</a></li>
+    <li><a href="/contact">Contact</a></li>
+    <li><a href="/members">Members</a></li>
     <li class="nav-social">
       <a href="https://instagram.com/thehockeylabofficial" class="nav-social-link nav-social-link--ig" target="_blank" rel="noopener" aria-label="Instagram">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
@@ -26,7 +26,7 @@ const NAV_HTML = `
         <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#080808"/></svg>
       </a>
     </li>
-    <li><a href="get-started.html" class="nav-btn nav-btn-charter">Get Started &rarr;</a></li>
+    <li><a href="/get-started" class="nav-btn nav-btn-charter">Get Started &rarr;</a></li>
   </ul>
   <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
     <span></span><span></span><span></span>
@@ -34,18 +34,18 @@ const NAV_HTML = `
 </nav>
 <div class="nav-mobile-menu" id="nav-mobile-menu">
   <ul class="nav-mobile-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="train.html">Train With Us</a></li>
-    <li><a href="on-ice.html">On-Ice</a></li>
-    <li><a href="mental-edge.html">Mental Edge</a></li>
-    <li><a href="method.html">The Method</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="faq.html">FAQ</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="members.html">Members</a></li>
-    <li><a href="get-started.html">Get Started</a></li>
+    <li><a href="/">Home</a></li>
+    <li><a href="/train">Train With Us</a></li>
+    <li><a href="/on-ice">On-Ice</a></li>
+    <li><a href="/mental-edge">Mental Edge</a></li>
+    <li><a href="/method">The Method</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/faq">FAQ</a></li>
+    <li><a href="/contact">Contact</a></li>
+    <li><a href="/members">Members</a></li>
+    <li><a href="/get-started">Get Started</a></li>
   </ul>
-  <a href="get-started.html" class="nav-btn-mobile">Get Started &rarr;</a>
+  <a href="/get-started" class="nav-btn-mobile">Get Started &rarr;</a>
   <div class="nav-mobile-social">
     <a href="https://instagram.com/thehockeylabofficial" class="nav-social-link nav-social-link--ig" target="_blank" rel="noopener" aria-label="Instagram">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
@@ -69,7 +69,7 @@ const FOOTER_HTML = `
       <p class="footer-desc">The Hockey Lab is a goalie-first development program inside the Coquitlam Express Performance Centre. General Manager &amp; Lead Instructor: Grant Truesdell. Built for goalies. Skaters welcome. Now open.</p>
       <div class="footer-waitlist-box">
         <div class="footer-waitlist-label">Now Open &mdash; Booking Sessions</div>
-        <a href="get-started.html#free-trial-booking">Book a free session or grab a Lab Pack &rarr;</a>
+        <a href="/get-started#free-trial-booking">Book a free session or grab a Lab Pack &rarr;</a>
       </div>
       <div class="footer-social">
         <a href="https://instagram.com/thehockeylabofficial" class="footer-social-link footer-social-link--ig" target="_blank" rel="noopener" aria-label="Instagram">
@@ -86,26 +86,26 @@ const FOOTER_HTML = `
     <div class="footer-col">
       <div class="footer-col-title">Train With Us</div>
       <ul>
-        <li><a href="get-started.html#free-trial-booking">Free Training Session</a></li>
-        <li><a href="train.html#dropin">Coached Drop-In ($60)</a></li>
-        <li><a href="train.html#packs">Lab Pack 5 ($275)</a></li>
-        <li><a href="train.html#packs">Lab Pack 10 ($525)</a></li>
-        <li><a href="train.html#membership">Lab Membership ($249/mo)</a></li>
-        <li><a href="train.html#plus">Lab Membership Plus ($499/mo)</a></li>
-        <li><a href="mental-edge.html">Mental Edge ($199)</a></li>
-        <li><a href="on-ice.html">On-Ice Coaching (from $150/hr)</a></li>
+        <li><a href="/get-started#free-trial-booking">Free Training Session</a></li>
+        <li><a href="/train#dropin">Coached Drop-In ($60)</a></li>
+        <li><a href="/train#packs">Lab Pack 5 ($275)</a></li>
+        <li><a href="/train#packs">Lab Pack 10 ($525)</a></li>
+        <li><a href="/train#membership">Lab Membership ($249/mo)</a></li>
+        <li><a href="/train#plus">Lab Membership Plus ($499/mo)</a></li>
+        <li><a href="/mental-edge">Mental Edge ($199)</a></li>
+        <li><a href="/on-ice">On-Ice Coaching (from $150/hr)</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <div class="footer-col-title">Navigate</div>
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="method.html">The Method</a></li>
-        <li><a href="mental-edge.html">Mental Edge</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="get-started.html">Get Started</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/method">The Method</a></li>
+        <li><a href="/mental-edge">Mental Edge</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/get-started">Get Started</a></li>
         <li><a href="https://g.page/r/CVE_VTfxO_5qEAE/review" target="_blank" rel="noopener">Review Us on Google</a></li>
       </ul>
     </div>
@@ -153,7 +153,7 @@ const FOOTER_HTML = `
 // ── MOBILE CTA BAR ──
 const MOBILE_CTA_HTML = `
 <div class="mobile-cta-bar" id="mobile-cta-bar">
-  <a href="get-started.html#free-trial-booking">Claim Your Free Session &rarr;</a>
+  <a href="/get-started#free-trial-booking">Claim Your Free Session &rarr;</a>
 </div>`;
 
 // ── INIT ──

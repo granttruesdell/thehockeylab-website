@@ -11,6 +11,7 @@ const NAV_HTML = `
     <li><a href="/on-ice">On-Ice</a></li>
     <li><a href="/mental-edge">Mental Edge</a></li>
     <li><a href="/method">The Method</a></li>
+        <li><a href="/book">Book a Session</a></li>
     <li><a href="/about">About</a></li>
     <li><a href="/faq">FAQ</a></li>
     <li><a href="/contact">Contact</a></li>
@@ -94,6 +95,7 @@ const FOOTER_HTML = `
         <li><a href="/train#plus">Lab Membership Plus ($499/mo)</a></li>
         <li><a href="/mental-edge">Mental Edge ($199)</a></li>
         <li><a href="/on-ice">On-Ice Coaching (from $100/hr)</a></li>
+        <li><a href="/services">All Services &amp; Pricing</a></li>
         <li><a href="/services#camps">Spring &amp; Summer Camps (TBA)</a></li>
       </ul>
     </div>

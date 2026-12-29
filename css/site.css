@@ -3,8 +3,6 @@
    Version 2.0 — Built with purpose
    ============================================================ */
 
-/* ── GOOGLE FONTS ── */
-@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;0,900;1,900&family=Rajdhani:wght@500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap');
 
 /* ── TOKENS ── */
 :root {
@@ -15,7 +13,7 @@
   --gold-dim:   rgba(255,215,0,0.07);
   --gold-border:rgba(255,215,0,0.22);
   --white-60:   rgba(255,255,255,0.60);
-  --white-35:   rgba(255,255,255,0.35);
+  --white-35:   rgba(255,255,255,0.55); /* 6.28:1 on the near-black ground; 0.35 measured 3.15:1 and failed WCAG AA */
   --white-15:   rgba(255,255,255,0.15);
   --white-08:   rgba(255,255,255,0.08);
   --pad-x:      clamp(24px, 6vw, 96px);

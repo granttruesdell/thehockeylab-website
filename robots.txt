@@ -1,11 +1,15 @@
-# The Hockey Lab — thehockeylabofficial.com
+# The Hockey Lab - thehockeylabofficial.com
 
 User-agent: *
 Allow: /
 
-# Post-purchase receipts, private member pages, intake forms and
-# retired campaign pages. All also carry a noindex meta tag; these
-# lines stop them being crawled in the first place.
+# Private and transactional pages. Each also carries a noindex meta tag.
+#
+# Retired URLs (/launch, /launch-v2, /early-bird, /_archive/) are
+# deliberately NOT listed here. They 301 to /train, and a blocked URL
+# cannot be crawled, so Google would never see the redirect and would
+# leave the old page in the index indefinitely. They stay crawlable
+# until the redirects have been processed.
 Disallow: /members
 Disallow: /meet-grant
 Disallow: /booking-preview
@@ -24,11 +28,6 @@ Disallow: /single-session-confirmation
 Disallow: /young-cup-charter-confirmation
 Disallow: /success
 Disallow: /waiver
-Disallow: /waitlist
-Disallow: /launch
-Disallow: /launch-v2
-Disallow: /early-bird
-Disallow: /_archive/
 
 # Netlify functions are an API, not content.
 Disallow: /.netlify/

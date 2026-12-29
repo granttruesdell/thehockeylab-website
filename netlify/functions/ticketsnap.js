@@ -62,6 +62,23 @@ exports.handler = async (event) => {
       const cfg = extractConfig(await res.text());
       if (!cfg) return fail(502, 'Could not parse booking config from TicketSnap');
 
+      // The Lab no longer sells 45-minute coached sessions: every standard
+      // coached session is 30 minutes at $60. TicketSnap still returns a
+      // retired 45-minute product (Coached-45-Minutes, $75), which would
+      // otherwise show up in the public picker and contradict every price
+      // on the site. Filter it out here rather than in the browser, so the
+      // widget, the Members page and anything else reading this endpoint
+      // all see the same catalogue.
+      //
+      // This is a stopgap. The real fix is retiring the product in
+      // TicketSnap; once that happens this filter simply matches nothing.
+      // Prices are still read live and never hardcoded, so the remaining
+      // types cannot drift out of sync with what actually gets charged.
+      const RETIRED_DURATIONS = [45];
+      const liveTypes = (cfg.types || []).filter(
+        (t) => !RETIRED_DURATIONS.includes(Number(t.duration_minutes))
+      );
+
       // Hand the browser only what the picker needs, and point the availability
       // URL back at this function rather than leaking the upstream one.
       return {
@@ -70,7 +87,7 @@ exports.handler = async (event) => {
         body: JSON.stringify({
           eventId: cfg.eventId,
           eventName: cfg.eventName,
-          types: cfg.types || [],
+          types: liveTypes,
           currency: cfg.currency || 'CAD',
           timeZone: cfg.timeZone || 'America/Vancouver',
           horizonDays: cfg.horizonDays,

@@ -6,6 +6,9 @@
   <title>About Grant Truesdell, Goalie Coach | The Hockey Lab Coquitlam</title>
   <meta name="description" content="Lead goalie coach for Coquitlam HC AAA and Tri-City Express U16 AAA, and the founder of The Hockey Lab. Thirty years in the position.">
   <link rel="canonical" href="https://thehockeylabofficial.com/about">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;0,900;1,900&family=Rajdhani:wght@500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap">
   <link rel="stylesheet" href="css/site.css">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -293,7 +296,11 @@
         <p>But mindset doesn't exist in a vacuum. To truly develop an athlete, the mental side had to be integrated directly with the physical and technical work. The system needed to expand.</p>
       </div>
       <div class="story-photo">
-        <img src="images/mental-edge-program.png" alt="The Mental Edge Coaching Program" loading="lazy">
+        <picture>
+          <source media="(max-width: 768px)" srcset="images/mental-edge-program-768.webp" type="image/webp">
+          <source srcset="images/mental-edge-program.webp" type="image/webp">
+          <img src="images/mental-edge-program.png" alt="The Mental Edge Coaching Program" width="1280" height="720" loading="lazy" decoding="async">
+        </picture>
       </div>
     </div>
 
@@ -415,6 +422,7 @@
 
 <div id="footer-placeholder"></div>
 <div id="mobile-cta-placeholder"></div>
+<script src="js/analytics.js"></script>
 <script src="js/shared.js"></script>
 <script>
   // Story nav active state on scroll

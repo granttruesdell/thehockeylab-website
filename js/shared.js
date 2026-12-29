@@ -11,7 +11,6 @@ const NAV_HTML = `
     <li><a href="/on-ice">On-Ice</a></li>
     <li><a href="/mental-edge">Mental Edge</a></li>
     <li><a href="/method">The Method</a></li>
-        <li><a href="/book">Book a Session</a></li>
     <li><a href="/about">About</a></li>
     <li><a href="/faq">FAQ</a></li>
     <li><a href="/contact">Contact</a></li>
@@ -88,6 +87,7 @@ const FOOTER_HTML = `
       <div class="footer-col-title">Train With Us</div>
       <ul>
         <li><a href="/get-started#free-trial-booking">Free Training Session</a></li>
+        <li><a href="/book">Book a Session</a></li>
         <li><a href="/train#dropin">Coached Drop-In ($60)</a></li>
         <li><a href="/train#packs">Lab Pack 5 ($275)</a></li>
         <li><a href="/train#packs">Lab Pack 10 ($525)</a></li>

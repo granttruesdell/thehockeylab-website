@@ -93,7 +93,7 @@ const FOOTER_HTML = `
         <li><a href="/train#membership">Lab Membership ($249/mo)</a></li>
         <li><a href="/train#plus">Lab Membership Plus ($499/mo)</a></li>
         <li><a href="/mental-edge">Mental Edge ($199)</a></li>
-        <li><a href="/on-ice">On-Ice Coaching (from $150/hr)</a></li>
+        <li><a href="/on-ice">On-Ice Coaching (from $100/hr)</a></li>
       </ul>
     </div>
     <div class="footer-col">
